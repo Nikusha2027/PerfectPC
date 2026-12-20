@@ -544,7 +544,11 @@ button { color: inherit; }
 .register-fields { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
 .register-fields[hidden] { display:none; }
 .legal-page { max-width:900px; min-height:70vh; margin:130px auto 50px; border:1px solid var(--line); padding:60px; background:var(--panel); }
-.legal-page h1 { margin:0 0 30px; font-size:clamp(38px,6vw,64px); }
+.legal-page h1 {
+  margin:0 0 30px;
+  font-size:clamp(28px, 6vw, 56px);
+  overflow-wrap:anywhere;
+}
 .legal-page section { border-bottom:1px solid var(--line); padding:18px 0 28px; }
 .legal-page section p { color:var(--muted); line-height:1.8; }
 .legal-page a.primary-cta { width:max-content; margin-top:30px; }
@@ -1900,6 +1904,11 @@ html[data-theme="dark"] .pc-page:not(.home-page) .pc-header {
   .simple-copy h1 { font-size: 42px; }
   .auth-uiverse-card { width: min(350px,100%); }
   .legal-page { margin: 64px 16px 32px; padding: 28px 20px; }
+  .legal-page h1 {
+    font-size:clamp(28px, 6vw, 36px);
+    line-height:1.2;
+    overflow-wrap:anywhere;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -2002,6 +2011,12 @@ html[data-theme="dark"] .filters button.active {
 .discount-offer .offer-copy h2 em { color:#ffad64; }
 
 @media (max-width:360px) {
+  body { min-width:0; }
+  .legal-page a.primary-cta {
+    width:100%;
+    padding:8px 10px;
+    text-align:center;
+  }
   .pc-header .logo-pixel { flex:0 0 28px; }
   .pc-header .header-faq { display:none; }
 }
