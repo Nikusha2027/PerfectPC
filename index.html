@@ -1,0 +1,591 @@
+<!doctype html>
+<html lang="ka">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f0ff">
+  <meta name="description" content="PerfectPC - კომპიუტერები, მონიტორები, კომპონენტები და გეიმინგ აქსესუარები">
+  <title>PerfectPC - იდეალური კომპიუტერი</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="theme.css">
+  <script defer src="theme.js"></script>
+  <script defer src="language.js"></script>
+</head>
+<body class="pc-page home-page">
+  <div class="pc-page-loader" data-page-loader role="status" aria-label="გვერდი იტვირთება">
+    <div class="pc-pyramid-loader" aria-hidden="true">
+      <div class="pc-pyramid-wrapper">
+        <span class="pc-pyramid-side pc-pyramid-side--1"></span>
+        <span class="pc-pyramid-side pc-pyramid-side--2"></span>
+        <span class="pc-pyramid-side pc-pyramid-side--3"></span>
+        <span class="pc-pyramid-side pc-pyramid-side--4"></span>
+        <span class="pc-pyramid-shadow"></span>
+      </div>
+    </div>
+  </div>
+  <header class="pc-header">
+    <a class="pc-logo" href="#top" aria-label="PerfectPC">
+      <img class="logo-pixel" src="festive-purple-p-cube-logo.png" alt="">
+      <span><strong>PERFECT</strong><em>PC</em></span>
+    </a>
+    <nav class="pc-nav" id="pc-nav" aria-label="მთავარი ნავიგაცია">
+      <a href="#shop">კომპიუტერები</a>
+      <a href="#shop" data-category-link="monitor">მონიტორები</a>
+      <a href="#shop" data-category-link="gpu">ვიდეო ბარათები</a>
+      <a href="#shop" data-category-link="cpu">პროცესორები</a>
+      <a href="#offers">აქციები</a>
+    </nav>
+    <div class="header-actions">
+      <input class="theme-checkbox" type="checkbox" data-theme-toggle aria-label="თემის შეცვლა">
+      <button class="header-cart" type="button" data-cart-open aria-haspopup="dialog">
+        <svg class="header-cart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <path d="M3 4h2l2.2 10.1a2 2 0 0 0 2 1.6h8.7a2 2 0 0 0 1.9-1.4L22 8H6"></path>
+          <circle cx="10" cy="20" r="1"></circle>
+          <circle cx="19" cy="20" r="1"></circle>
+        </svg>
+        <span>კალათა</span><b data-cart-count>0</b>
+      </button>
+      <a class="header-login" href="auth.html">შესვლა</a>
+      <a class="header-register" href="auth.html?mode=register">რეგისტრაცია</a>
+      <button class="menu-button" type="button" data-menu-toggle aria-expanded="false" aria-controls="pc-nav" aria-label="მენიუს გახსნა">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <dialog class="cart-dialog" id="shopping-cart" aria-labelledby="cart-title">
+    <div class="cart-heading">
+      <h2 id="cart-title">შენი კალათა</h2>
+      <button type="button" data-cart-close aria-label="დახურვა">×</button>
+    </div>
+    <p class="cart-empty" id="cart-empty">კალათა ცარიელია.</p>
+    <div id="cart-items"></div>
+    <div class="cart-total">
+      <strong>ჯამი: <span id="cart-total">0 ₾</span></strong>
+      <a href="contact.html">შეკვეთის გაგრძელება →</a>
+    </div>
+  </dialog>
+
+  <main id="top">
+    <section class="holiday-hero" aria-label="საახალწლო ბანერი 2027">
+      <div class="holiday-banner-stage">
+        <img class="holiday-banner-image" src="new-year-2027-banner.jpg" alt="საახალწლო გეიმინგ კომპიუტერები, სანტა კლაუსი, თოვლის კაცი და 2027 წლის მისალოცი წარწერა" fetchpriority="high">
+        <div class="holiday-copy">
+          <p class="holiday-eyebrow">★ საახალწლო ფასდაკლებები ★</p>
+          <h1 class="holiday-title">შენი ახალი <span>გეიმინგ სისტემა</span></h1>
+          <p class="holiday-tagline">🎁 გახდი თამაშების სამყაროს ნაწილი!</p>
+          <a class="holiday-cta" href="#offers">იხილე აქციები <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="holiday-services" aria-label="მომსახურებები">
+          <div class="holiday-service">
+            <svg class="holiday-service-icon" viewBox="0 0 48 48" aria-hidden="true">
+              <path d="M4 12h24v22H4zM28 20h8l8 8v6H28z"></path>
+              <circle cx="13" cy="37" r="4"></circle>
+              <circle cx="36" cy="37" r="4"></circle>
+            </svg>
+            <span><strong>უფასო მიწოდება</strong><small>საქართველოს მასშტაბით</small></span>
+          </div>
+          <div class="holiday-service">
+            <svg class="holiday-service-icon" viewBox="0 0 48 48" aria-hidden="true">
+              <path d="m24 4 16 6v12c0 10-6 17-16 22C14 39 8 32 8 22V10z"></path>
+              <path d="m16 24 6 6 11-12"></path>
+            </svg>
+            <span><strong>გარანტია</strong><small>სანდო ხარისხი</small></span>
+          </div>
+          <div class="holiday-service">
+            <svg class="holiday-service-icon" viewBox="0 0 48 48" aria-hidden="true">
+              <path d="M7 25v-3a17 17 0 0 1 34 0v3"></path>
+              <rect x="5" y="23" width="9" height="14" rx="4"></rect>
+              <rect x="34" y="23" width="9" height="14" rx="4"></rect>
+              <path d="M41 35c0 6-5 9-12 9"></path>
+              <circle cx="27" cy="44" r="2"></circle>
+            </svg>
+            <span><strong>პროფესიული მხარდაჭერა</strong><small>24/7</small></span>
+          </div>
+          <div class="holiday-service">
+            <svg class="holiday-service-icon" viewBox="0 0 48 48" aria-hidden="true">
+              <path d="M6 20h36v23H6zM4 12h40v9H4zM24 12v31"></path>
+              <path d="M24 12c-2-9-13-12-14-5-1 5 9 5 14 5Zm0 0c2-9 13-12 14-5 1 5-9 5-14 5Z"></path>
+            </svg>
+            <span><strong>საჩუქრები და აქციები</strong><small>ყოველკვირა</small></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="category-section" aria-labelledby="category-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">კატეგორიები</p>
+          <h2 id="category-title">აირჩიე შენი <em>კომპონენტი</em></h2>
+        </div>
+      </div>
+      <div class="category-grid">
+        <button class="category-card purple" type="button" data-category-link="computer">
+          <img class="category-photo" src="case-10.jpg" alt="გეიმინგ კომპიუტერები">
+          <span class="category-art tower-icon"><i></i></span>
+          <span><small>მზა და მორგებული</small><strong>კომპიუტერები</strong></span>
+          <b>→</b>
+        </button>
+        <button class="category-card" type="button" data-category-link="monitor">
+          <img class="category-photo" src="monitor-1.jpg" alt="მონიტორები">
+          <span class="category-art monitor-icon"><i></i></span>
+          <span><small>240 Hz და მეტი</small><strong>მონიტორები</strong></span>
+          <b>→</b>
+        </button>
+        <button class="category-card" type="button" data-category-link="gpu">
+          <img class="category-photo" src="gpu-1.jpg" alt="ვიდეო ბარათები">
+          <span class="category-art chip-icon"><i></i></span>
+          <span><small>GPU · 8–24 GB</small><strong>ვიდეო ბარათები</strong></span>
+          <b>→</b>
+        </button>
+        <button class="category-card" type="button" data-category-link="accessory">
+          <img class="category-photo" src="keyboard-1.jpg" alt="კომპიუტერული აქსესუარები">
+          <span class="category-art keyboard-icon"><i></i></span>
+          <span><small>მაუსი · კლავიატურა</small><strong>აქსესუარები</strong></span>
+          <b>→</b>
+        </button>
+      </div>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading shop-heading">
+        <div>
+          <p class="eyebrow">კატალოგი</p>
+          <h2>შენთვის <em>შერჩეული</em></h2>
+        </div>
+      </div>
+
+      <div class="catalog-layout">
+        <aside class="catalog-sidebar">
+          <label class="shop-search">
+            <span>⌕</span>
+            <input type="search" data-product-search aria-label="პროდუქტის ძებნა" placeholder="რას ეძებ?">
+          </label>
+          <h3>პროდუქტის კატეგორია</h3>
+          <nav class="filters" aria-label="პროდუქტის კატეგორიები">
+            <button class="active" type="button" data-filter="computer" onclick="setCatalogFilter('computer')">კომპიუტერები</button>
+            <button type="button" data-filter="monitor" onclick="setCatalogFilter('monitor')">მონიტორები</button>
+            <button type="button" data-filter="gpu" onclick="setCatalogFilter('gpu')">ვიდეო ბარათები</button>
+            <button type="button" data-filter="cpu" onclick="setCatalogFilter('cpu')">პროცესორები</button>
+            <button type="button" data-filter="ram" onclick="setCatalogFilter('ram')">ოპერატიული მეხსიერება</button>
+            <button type="button" data-filter="ssd" onclick="setCatalogFilter('ssd')">SSD და მეხსიერება</button>
+            <button type="button" data-filter="psu" onclick="setCatalogFilter('psu')">კვების ბლოკები</button>
+            <button type="button" data-filter="headset" onclick="setCatalogFilter('headset')">Gaming Headset</button>
+            <button type="button" data-filter="accessory" onclick="setCatalogFilter('accessory')">აქსესუარები</button>
+          </nav>
+        </aside>
+        <div class="catalog-main">
+          <article class="monitor-showcase computer-showcase" data-computer-showcase hidden>
+            <img src="neon-christmas-gaming-pc.png" alt="ნეონური საშობაო გეიმინგ კომპიუტერი — AMD Ryzen 9 9950X3D, RTX 5090 32GB, 64GB DDR5, 4TB NVMe" loading="eager">
+            <div class="monitor-showcase-copy">
+              <p class="eyebrow">კომპიუტერების სექცია</p>
+              <h3>ნეონური საშობაო გეიმინგ კომპიუტერი</h3>
+              <p>Ryzen 9 9950X3D და RTX 5090 32GB — 64GB DDR5, 4TB NVMe, 420 მმ თხევადი გაგრილება და 1200W კვების ბლოკი.</p>
+            </div>
+          </article>
+          <article class="monitor-showcase gpu-showcase" data-gpu-showcase hidden>
+            <img src="christmas-rtx-5090-flagship.png" alt="საშობაო NVIDIA RTX 5090 ფლაგმანი — 32GB GDDR7 მეხსიერება" loading="lazy">
+            <div class="monitor-showcase-copy">
+              <p class="eyebrow">ვიდეო ბარათების სექცია</p>
+              <h3>საშობაო NVIDIA RTX 5090 ფლაგმანი</h3>
+              <p>GeForce RTX 5090 — 32GB GDDR7 მეხსიერება, 512-bit სალტე და Blackwell არქიტექტურა.</p>
+            </div>
+          </article>
+          <article class="monitor-showcase cpu-showcase" data-cpu-showcase hidden>
+            <img src="christmas-ryzen-9-9950x3d.png" alt="AMD Ryzen 9 9950X3D — 16 ბირთვი, 32 ნაკადი, 5.7 GHz-მდე, 128 MB 3D V-Cache" loading="lazy">
+            <div class="monitor-showcase-copy">
+              <p class="eyebrow">პროცესორების სექცია</p>
+              <h3>AMD Ryzen 9 9950X3D — ძალა თამაშის გულში</h3>
+              <p>16 ბირთვი, 32 ნაკადი და 3D V-Cache™ (128 MB) — წარმადობა თამაშებისა და მომთხოვნი სამუშაოებისთვის.</p>
+            </div>
+          </article>
+          <article class="monitor-showcase ssd-showcase" data-ssd-showcase hidden>
+            <img src="christmas-samsung-990-pro-ssd.png" alt="Samsung 990 PRO NVMe SSD — 4TB, PCIe 4.0 x4, წაკითხვის სიჩქარე 7450 MB/s-მდე" loading="lazy">
+            <div class="monitor-showcase-copy">
+              <p class="eyebrow">SSD და მეხსიერების სექცია</p>
+              <h3>Samsung 990 PRO — სიჩქარე, რომელიც არ გალოდინებს</h3>
+              <p>4TB NVMe SSD PCIe 4.0 x4 ინტერფეისით — წაკითხვა 7450 MB/s-მდე და ჩაწერა 6900 MB/s-მდე.</p>
+            </div>
+          </article>
+          <article class="monitor-showcase ram-showcase" data-ram-showcase hidden>
+            <img src="christmas-kingston-fury-beast-ddr5.png" alt="Kingston FURY Beast DDR5 — 64GB მეხსიერება, 6000MHz" loading="lazy">
+            <div class="monitor-showcase-copy">
+              <p class="eyebrow">ოპერატიული მეხსიერების სექცია</p>
+              <h3>Kingston FURY Beast — სისწრაფე თამაშის გულში</h3>
+              <p>64GB DDR5 მეხსიერება, 6000MHz სიხშირით — გლუვი გეიმინგისა და მომთხოვნი სამუშაოებისთვის.</p>
+            </div>
+          </article>
+          <article class="monitor-showcase psu-showcase" data-psu-showcase hidden>
+            <img src="christmas-msi-mpg-a1200g-psu.png" alt="MSI MPG A1200G PCIE5 — 1200W, 80+ Gold, ATX 3.0 და PCIe 5.0" loading="lazy">
+            <div class="monitor-showcase-copy">
+              <p class="eyebrow">კვების ბლოკების სექცია</p>
+              <h3>MSI MPG A1200G — მძლავრი ენერგია შენი სისტემისთვის</h3>
+              <p>1200W სიმძლავრე, 80+ Gold ეფექტურობა, Zero Frozr გაგრილება და ATX 3.0 / PCIe 5.0 მხარდაჭერა.</p>
+            </div>
+          </article>
+          <article class="monitor-showcase headset-showcase" data-headset-showcase hidden>
+            <img src="christmas-hyperx-cloud-iii-headset.png" alt="HyperX Cloud III სათამაშო ყურსასმენი — 7.1 ხმა, DTS Headphone:X და ხმაურის ჩახშობის მიკროფონი" loading="lazy">
+            <div class="monitor-showcase-copy">
+              <p class="eyebrow">Gaming Headset</p>
+              <h3>HyperX Cloud III — კომფორტი და ხმა თამაშის ახალ დონეზე</h3>
+              <p>7.1 სივრცული ხმა, DTS Headphone:X, 300 გრამზე ნაკლები წონა და ხმაურის ჩახშობის მიკროფონი.</p>
+            </div>
+          </article>
+          <article class="monitor-showcase keyboard-showcase" data-keyboard-showcase hidden>
+            <img src="christmas-premium-gaming-keyboards.png" alt="პრემიუმ გეიმინგ კლავიატურები — Logitech G Pro X TKL, Razer Huntsman V3 Pro და SteelSeries Apex Pro TKL" loading="lazy">
+            <div class="monitor-showcase-copy">
+              <p class="eyebrow">კლავიატურების სექცია</p>
+              <h3>პრემიუმ კლავიატურები</h3>
+              <p>Logitech, Razer და SteelSeries-ის გეიმინგ კლავიატურები — RGB განათება, სწრაფი რეაგირება და 0.1 ms-მდე დაყოვნება.</p>
+            </div>
+          </article>
+          <article class="monitor-showcase" data-monitor-showcase hidden>
+            <img src="christmas-triple-monitor-setup.png" alt="საშობაო სამმაგი მონიტორის გეიმინგ სადგური — 3 × Samsung Odyssey G9, 49 დიუმი, 240 Hz" loading="lazy">
+            <div class="monitor-showcase-copy">
+              <p class="eyebrow">სამმაგი მონიტორის გეიმინგ სადგური</p>
+              <h3>ჩაეფლე თამაშში — სამმაგი ხედვით</h3>
+              <p>სამი 49-დუიმიანი Samsung Odyssey G9 — QLED, 240 Hz და G-SYNC. ყოველი თამაში ახალ სამყაროდ იქცევა.</p>
+            </div>
+          </article>
+          <div class="product-grid" id="product-grid"></div>
+          <nav class="catalog-pagination" aria-label="კატალოგის გვერდები" data-pagination></nav>
+        </div>
+      </div>
+    </section>
+
+    <section class="offer-section discount-offer" id="offers">
+      <div class="offer-copy">
+        <p class="eyebrow">სპეციალური შეთავაზება</p>
+        <h2><em>25% ფასდაკლება</em> კატალოგის პროდუქტებზე</h2>
+        <p>ფასდაკლება ვრცელდება კატალოგში არსებულ ყველა განსხვავებულ პროდუქტზე.</p>
+      </div>
+      <a class="offer-button" href="#shop">ფასდაკლებული პროდუქტების ნახვა →</a>
+    </section>
+
+    <section class="offer-section" id="build">
+      <div class="offer-copy">
+        <p class="eyebrow">შენზე მორგებული შეკვეთა</p>
+        <h2>რას ეძებ ? <em>დაგეხმარები</em></h2>
+        <p>მოგვიყევი ბიუჯეტი და მიზანი - ჩვენი სპეციალისტი ააწყობს მაქსიმალურად ეფექტურ კონფიგურაციას.</p>
+      </div>
+      <a class="offer-button" href="contact.html">PC-ის შეკრება →</a>
+    </section>
+
+    <section class="faq-section" id="faq">
+      <div class="faq-heading">
+        <p class="eyebrow">FAQ</p>
+        <h2>ხშირად დასმული <em>კითხვები</em></h2>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>რამდენი დღე სჭირდება შეკვეთის доставკას?</summary>
+          <p>თბილისში მიწოდება ჩვეულებრივ 1 სამუშაო დღეში ხდება, რეგიონებში - 2-3 სამუშაო დღეში.</p>
+        </details>
+        <details>
+          <summary>აქვს თუ არა კომპიუტერებს გარანტია?</summary>
+          <p>კომპიუტერებს და კომპონენტებს აქვს წარმოების/მაღაზიის გარანტია. კონკრეტული ვადა პროდუქტიდან და მწარმოებლის პირობებიდან დამოკიდებულია.</p>
+        </details>
+        <details>
+          <summary>შესაძლებელია კონფიგურაციის შერჩევა?</summary>
+          <p>დიახ. მოგვწერეთ ბიუჯეტი, პროგრამები და ძირითადი მიზანი - ჩვენი კონსულტანტი შემოგთავაზებს შესაბამის სისტემას.</p>
+        </details>
+        <details>
+          <summary>შესაძლებელია განვადება?</summary>
+          <p>განვადება ხელმისაწვდომია შერჩეულ პროდუქტებზე. დეტალების დადასტურება საკონტაქტო ფორმით ან ტელეფონზე შესაძლებელია.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pc-footer">
+    <a class="pc-logo" href="#top"><img class="logo-pixel" src="festive-purple-p-cube-logo.png" alt=""><span><strong>PERFECT</strong><em>PC</em></span></a>
+    <p>ყველაფერი კომპიუტერებისთვის და გეიმინგისთვის.</p>
+    <nav><a href="contact.html">კონტაქტი</a><a href="privacy.html">კონფიდენციალურობა</a><a href="terms.html">პირობები</a></nav>
+  </footer>
+  <a class="support-box" href="tel:+995322000000" aria-label="დახმარება: 032 2 000 000">
+    <span class="support-icon" aria-hidden="true">☎</span>
+    <span><small>დახმარება</small><strong>032 2 000 000</strong></span>
+  </a>
+  <script>
+    const products = [
+      ["computer","PerfectPC Obsidian 5","Intel Core Ultra 5 · RTX 5060 · 32 GB","6999","assets/category/case-10.jpg"],
+      ["computer","PerfectPC Glacier 7","AMD Ryzen 7 · RX 9070 XT · 32 GB","7999","assets/category/case-11.jpg"],
+      ["computer","PerfectPC Gladius 5","Intel Core Ultra 5 · RX 9060 XT · 16 GB","5399","assets/category/case-12.jpg"],
+      ["computer","PerfectPC Vector 3","Intel Core i3 · 8 GB RAM · Office","1099","assets/category/case-13.jpg"],
+      ["computer","PerfectPC Phantom X","AMD Ryzen 9 · RTX 5090 · 64 GB","12499","assets/category/case-14.jpg"],
+      ["computer","PerfectPC Arctic Pro","Intel Core i7 · RTX 5070 Ti · 32 GB","7999","assets/category/case-15.jpg"],
+      ["computer","PerfectPC Abyssal Prime","AMD Ryzen 7 9800X3D · GeForce RTX 5070 Ti · 32 GB DDR5","10999","assets/category/case-7.jpg"],
+      ["computer","PerfectPC Titan Sovereign","Intel Core Ultra 9 285K · GeForce RTX 5080 · 64 GB DDR5","17999","assets/category/case-8.jpg"],
+      ["computer","PerfectPC Aetherion X","AMD Ryzen 9 9900X3D · Radeon RX 9070 XT · 64 GB DDR5","14999","assets/category/case-9.jpg"],
+      ["computer","PerfectPC Oblivion RTX","Intel Core i9-14900KS · GeForce RTX 4090 · 64 GB DDR5","21999","assets/category/case-16.jpg"],
+      ["computer","PerfectPC Nightfall Ultra","AMD Ryzen 9 7950X3D · GeForce RTX 4080 SUPER · 64 GB DDR5","19999","assets/category/case-17.jpg"],
+      ["computer","PerfectPC Valkyrie 7","Intel Core Ultra 7 265K · GeForce RTX 5070 · 32 GB DDR5","12999","assets/category/case-18.jpg"],
+      ["computer","PerfectPC Tempest Pro","AMD Ryzen 7 9700X · Radeon RX 7900 XTX · 32 GB DDR5","14499","assets/category/case-19.jpg"],
+      ["computer","PerfectPC Nova Striker","Intel Core i7-14700K · GeForce RTX 4070 Ti SUPER · 32 GB DDR5","13999","assets/category/case-20.jpg"],
+      ["computer","PerfectPC Ironclad 9","AMD Ryzen 9 7900X · Radeon RX 7900 XT · 64 GB DDR5","16999","assets/category/case-21.jpg"],
+      ["computer","PerfectPC Crimson Vortex","Intel Core i5-14600KF · GeForce RTX 4070 SUPER · 32 GB DDR5","9999","assets/category/case-22.jpg"],
+      ["computer","PerfectPC FrostByte X","AMD Ryzen 7 7800X3D · Radeon RX 7900 GRE · 32 GB DDR5","11499","assets/category/case-23.jpg"],
+      ["computer","PerfectPC Eclipse Vector","Intel Core Ultra 5 245K · GeForce RTX 5060 Ti 16 GB · 32 GB DDR5","8499","assets/category/case-24.jpg"],
+      ["computer","PerfectPC Radeon Overdrive","AMD Ryzen 5 9600X · Radeon RX 9070 · 32 GB DDR5","9499","assets/category/case-25.jpg"],
+      ["computer","PerfectPC Hyperion Elite","Intel Core i9-14900K · GeForce RTX 5080 · 64 GB DDR5","17499","assets/category/case-26.jpg"],
+      ["monitor","Vision 27 QHD 180","27 დიუმი · 2K · 180 Hz · 1 ms","699","assets/category/monitor-1.jpg"],
+      ["monitor","Ultraview 34 UW","34 დიუმი · UWQHD · 165 Hz · Curved","1299","assets/category/monitor-2.jpg"],
+      ["monitor","Apex 32 OLED","32 დიუმი · 4K · OLED · 240 Hz","2499","assets/category/monitor-3.jpg"],
+      ["monitor","Pulse 24 IPS","24 დიუმი · Full HD · 165 Hz","499","assets/category/monitor-4.jpg"],
+      ["gpu","Radeon RX 9070 XT","16 GB GDDR6 · 300 W · Triple Fan","1799","assets/category/gpu-1.jpg"],
+      ["gpu","GeForce RTX 5070 Ti","16 GB GDDR7 · DLSS · Ray Tracing","3199","assets/category/gpu-2.jpg"],
+      ["gpu","Radeon RX 9060 XT","16 GB GDDR6 · 4K Ready","1699","assets/category/gpu-3.jpg"],
+      ["gpu","ROG Astral GeForce RTX 5080 OC","16 GB GDDR7 · DLSS 4 · Ray Tracing","5299","assets/category/gpu-4.jpg"],
+      ["cpu","AMD Ryzen 7 7800X3D","8 Core · 16 Thread · 5.0 GHz","1299","assets/category/cpu-1.jpg"],
+      ["cpu","Intel Core Ultra 7","20 Core · 24 Thread · 5.4 GHz","1799","assets/category/cpu-2.jpg"],
+      ["cpu","AMD Ryzen 9 9950X3D","16 Core · 32 Thread · up to 5.7 GHz","2899","assets/category/cpu-3.jpg"],
+      ["ram","Fury RGB DDR5 32GB","2 × 16 GB · 6000 MHz","499","assets/category/ram-1.jpg"],
+      ["ram","Trident Z5 RGB 64GB","2 × 32 GB · 6400 MHz · DDR5","899","assets/category/ram-2.jpg"],
+      ["ram","Trident Z5 Neo RGB 32GB","2 × 16 GB · DDR5 · 6000 MHz","529","assets/category/ram-3.jpg"],
+      ["ram","Vengeance DDR5 64GB","2 × 32 GB · DDR5 · 6000 MHz","749","assets/category/ram-4.jpg"],
+      ["ssd","NVMe Pro SSD 2TB","PCIe 4.0 · 7400 MB/s","379","assets/category/ssd-1.jpg"],
+      ["ssd","NVMe Fire 1TB","PCIe 5.0 · 10 000 MB/s","599","assets/category/ssd-2.jpg"],
+      ["ssd","Samsung 990 PRO 2TB","PCIe 4.0 · up to 7450 MB/s","499","assets/category/ssd-3.jpg"],
+      ["ssd","WD_BLACK SN850X 2TB","PCIe 4.0 · up to 7300 MB/s","479","assets/category/ssd-4.jpg"],
+      ["ssd","Crucial T705 2TB","PCIe 5.0 · up to 14 500 MB/s","899","assets/category/ssd-5.jpg"],
+      ["psu","Apex Gold PSU 850W","ATX 3.0 · 80+ Gold · Modular","329","assets/category/psu-1.jpg"],
+      ["psu","Titan Platinum PSU 1000W","ATX 3.1 · 80+ Platinum","799","assets/category/psu-2.jpg"],
+      ["psu","Seasonic VERTEX PX-1200","1200W · 80+ Platinum · ATX 3.1","1099","assets/category/psu-3.jpg"],
+      ["psu","Corsair RM1000x SHIFT","1000W · 80+ Gold · Fully Modular","749","assets/category/psu-4.jpg"],
+      ["psu","be quiet! Dark Power 13","1000W · 80+ Titanium · ATX 3.0","999","assets/category/psu-5.jpg"],
+      ["headset","Nova Halo RGB Pro","50 mm drivers · Virtual 7.1 · RGB · Noise-cancelling mic","349","assets/category/headset-1.jpg"],
+      ["headset","Spectra Pulse Wireless","2.4 GHz Wireless · 50 mm drivers · RGB · 7.1 Surround","499","assets/category/headset-2.jpg"],
+      ["headset","VoidStrike Elite RGB","53 mm drivers · USB-C · RGB · Detachable mic","429","assets/category/headset-3.jpg"],
+      ["accessory","Perfect Keys RGB","Mechanical · Hot-Swap · PBT","219","assets/category/keyboard-1.jpg"],
+      ["accessory","Nova TKL RGB","TKL · Optical switches · RGB","249","assets/category/keyboard-2.jpg"],
+      ["accessory","Pulse Mini 75","75% · Wireless · RGB","279","assets/category/keyboard-3.jpg"],
+      ["accessory","Vortex Compact 65","65% · RGB · Aluminum","289","assets/category/keyboard-4.jpg"],
+      ["accessory","Glacier 80 Gaming","80% · RGB · USB-C","319","assets/category/keyboard-5.jpg"],
+      ["accessory","Shadow Tenkeyless","TKL · Mechanical · RGB","259","assets/category/keyboard-6.jpg"],
+      ["accessory","Phantom Low Profile","Low profile · Hot-swap · RGB","299","assets/category/keyboard-7.jpg"],
+      ["accessory","Aurora Full Size","Full size · RGB · Macro keys","349","assets/category/keyboard-8.jpg"],
+      ["accessory","Cyber 60 Wireless","60% · Wireless · RGB","329","assets/category/keyboard-9.jpg"],
+      ["accessory","Titan Elite 96","96% · RGB · Volume knob","389","assets/category/keyboard-10.jpg"]
+    ];
+
+    const discountPercent = 25;
+    const getSalePrice = price => Math.round(Number(price) * (100 - discountPercent) / 100);
+    const getProductId = product => `${product[0]}-${product[1]}`.replace(/\s+/g, "-").toLowerCase();
+    const getProductName = product => product[0] === "computer" ? product[1].replace(/^PerfectPC\s+/, "") : product[1];
+    const imagePath = path => path.replace(/^assets\/(?:category\/)?/, "");
+    const productById = new Map(products.map(product => [getProductId(product), product]));
+    let cart = JSON.parse(localStorage.getItem("perfectpc-cart") || "{}");
+    Object.entries(cart).forEach(([id, item]) => {
+      const product = productById.get(id);
+      if (!product) {
+        delete cart[id];
+        return;
+      }
+      item.originalPrice = Number(product[3]);
+      item.price = getSalePrice(product[3]);
+      item.name = getProductName(product);
+    });
+    const grid = document.querySelector("#product-grid");
+    const pagination = document.querySelector("[data-pagination]");
+    const computerShowcase = document.querySelector("[data-computer-showcase]");
+    const gpuShowcase = document.querySelector("[data-gpu-showcase]");
+    const cpuShowcase = document.querySelector("[data-cpu-showcase]");
+    const ssdShowcase = document.querySelector("[data-ssd-showcase]");
+    const ramShowcase = document.querySelector("[data-ram-showcase]");
+    const psuShowcase = document.querySelector("[data-psu-showcase]");
+    const headsetShowcase = document.querySelector("[data-headset-showcase]");
+    const keyboardShowcase = document.querySelector("[data-keyboard-showcase]");
+    const monitorShowcase = document.querySelector("[data-monitor-showcase]");
+    let currentPage = 1;
+    let activeFilter = "computer";
+    let searchQuery = "";
+
+    function renderCatalog() {
+      const pageSize = activeFilter === "computer" ? 6 : 10;
+      computerShowcase.hidden = activeFilter !== "computer";
+      gpuShowcase.hidden = activeFilter !== "gpu";
+      cpuShowcase.hidden = activeFilter !== "cpu";
+      ssdShowcase.hidden = activeFilter !== "ssd";
+      ramShowcase.hidden = activeFilter !== "ram";
+      psuShowcase.hidden = activeFilter !== "psu";
+      headsetShowcase.hidden = activeFilter !== "headset";
+      keyboardShowcase.hidden = activeFilter !== "accessory";
+      monitorShowcase.hidden = activeFilter !== "monitor";
+      const visible = products.filter(product =>
+        (activeFilter === "all" || product[0] === activeFilter) &&
+        product.join(" ").toLowerCase().includes(searchQuery)
+      );
+      const pageCount = Math.max(1, Math.ceil(visible.length / pageSize));
+      currentPage = Math.min(currentPage, pageCount);
+      grid.replaceChildren();
+
+      visible.slice((currentPage - 1) * pageSize, currentPage * pageSize).forEach(product => {
+        const card = document.createElement("article");
+        card.className = "product-card";
+        const originalPrice = Number(product[3]);
+        const salePrice = getSalePrice(originalPrice);
+        const productName = getProductName(product);
+        card.dataset.productId = getProductId(product);
+        card.dataset.productName = productName;
+        card.dataset.originalPrice = String(originalPrice);
+        card.dataset.productPrice = String(salePrice);
+        card.innerHTML = `
+          <div class="product-visual"><img class="${product[0] === "headset" ? "headset-product-image" : ""}" src="${imagePath(product[4])}" alt="${productName}" loading="lazy"></div>
+          <div class="product-body">
+            <small>${product[0] === "computer" ? "მზა PC" : product[0] === "monitor" ? "მონიტორი" : product[0] === "headset" ? "Gaming Headset" : "კომპიუტერული ტექნიკა"}</small>
+            <h3>${productName}</h3>
+            <p>${product[2]}</p>
+            <div class="product-buy">
+              <div class="product-prices"><del>${originalPrice.toLocaleString()} ₾</del><strong>${salePrice.toLocaleString()} ₾</strong></div>
+              <span class="discount-badge">−${discountPercent}%</span>
+              <button type="button" data-cart-add>კალათაში +</button>
+            </div>
+          </div>`;
+        grid.append(card);
+      });
+
+      pagination.replaceChildren();
+      for (let page = 1; page <= pageCount; page++) {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.textContent = String(page);
+        button.classList.toggle("active", page === currentPage);
+        button.addEventListener("click", () => {
+          currentPage = page;
+          renderCatalog();
+          document.querySelector("#shop").scrollIntoView({behavior:"smooth", block:"start"});
+        });
+        pagination.append(button);
+      }
+      bindCartButtons();
+      renderCart();
+    }
+
+    const dialog = document.querySelector("#shopping-cart");
+    const cartItems = document.querySelector("#cart-items");
+    const cartEmpty = document.querySelector("#cart-empty");
+    const cartCount = document.querySelector("[data-cart-count]");
+    const cartTotal = document.querySelector("#cart-total");
+
+    function renderCart() {
+      const entries = Object.entries(cart);
+      cartCount.textContent = String(entries.length);
+      cartEmpty.hidden = entries.length > 0;
+      cartItems.replaceChildren();
+      let total = 0;
+      entries.forEach(([id,item]) => {
+        total += item.price * item.quantity;
+        const row = document.createElement("div");
+        row.className = "cart-row";
+        row.innerHTML = `<div><strong>${item.name}</strong><small><del>${(item.originalPrice || item.price).toLocaleString()} ₾</del> <strong>${item.price.toLocaleString()} ₾</strong></small></div><button type="button" data-remove="${id}" aria-label="წაშლა">×</button>`;
+        cartItems.append(row);
+      });
+      cartTotal.textContent = `${total.toLocaleString()} ₾`;
+      document.querySelectorAll("[data-cart-add]").forEach(button => {
+        const card = button.closest("[data-product-id]");
+        const inCart = card ? Boolean(cart[card.dataset.productId]) : false;
+        button.textContent = inCart ? "კალათაშია" : "კალათაში +";
+        button.classList.toggle("is-added", inCart);
+      });
+      localStorage.setItem("perfectpc-cart", JSON.stringify(cart));
+    }
+
+    function bindCartButtons() {
+      document.querySelectorAll("[data-cart-add]").forEach(button => {
+        if (button.dataset.bound) return;
+        button.dataset.bound = "true";
+        button.addEventListener("click", () => {
+          const card = button.closest("[data-product-id]");
+          cart[card.dataset.productId] = {
+            name: card.dataset.productName,
+            originalPrice: Number(card.dataset.originalPrice),
+            price: Number(card.dataset.productPrice),
+            quantity: 1
+          };
+          renderCart();
+        });
+      });
+    }
+
+    cartItems.addEventListener("click", event => {
+      const button = event.target.closest("[data-remove]");
+      if (!button) return;
+      delete cart[button.dataset.remove];
+      renderCart();
+    });
+    document.querySelector("[data-cart-open]").addEventListener("click", () => dialog.showModal());
+    document.querySelector("[data-cart-close]").addEventListener("click", () => dialog.close());
+    dialog.addEventListener("click", event => { if (event.target === dialog) dialog.close(); });
+
+    document.querySelectorAll(".filters [data-filter]").forEach(button => {
+      button.addEventListener("click", () => {
+        document.querySelectorAll(".filters [data-filter]").forEach(item => item.classList.remove("active"));
+        button.classList.add("active");
+        activeFilter = button.dataset.filter;
+        currentPage = 1;
+        renderCatalog();
+      });
+    });
+
+    window.setCatalogFilter = function(filter) {
+      const button = document.querySelector(`.filters [data-filter="${filter}"]`);
+      if (button) {
+        document.querySelectorAll(".filters [data-filter]").forEach(item => item.classList.remove("active"));
+        button.classList.add("active");
+      }
+      activeFilter = filter;
+      currentPage = 1;
+      renderCatalog();
+      document.querySelector("#shop").scrollIntoView({ behavior: "smooth", block: "start" });
+    };
+
+    document.addEventListener("click", event => {
+      const categoryLink = event.target.closest("[data-category-link]");
+      if (!categoryLink) return;
+      const filter = categoryLink.dataset.categoryLink;
+      const filterButton = document.querySelector(`.filters [data-filter="${filter}"]`);
+      if (filterButton) filterButton.click();
+      document.querySelector("#shop").scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+
+    document.querySelector("[data-product-search]").addEventListener("input", event => {
+      searchQuery = event.target.value.trim().toLowerCase();
+      currentPage = 1;
+      renderCatalog();
+    });
+
+    const menuButton = document.querySelector("[data-menu-toggle]");
+    const nav = document.querySelector("#pc-nav");
+    if (menuButton && nav) {
+      const closeMenu = () => {
+        menuButton.setAttribute("aria-expanded", "false");
+        menuButton.setAttribute("aria-label", "მენიუს გახსნა");
+        nav.classList.remove("is-open");
+      };
+
+      menuButton.addEventListener("click", () => {
+        const open = menuButton.getAttribute("aria-expanded") === "true";
+        menuButton.setAttribute("aria-expanded", String(!open));
+        menuButton.setAttribute("aria-label", open ? "მენიუს გახსნა" : "მენიუს დახურვა");
+        nav.classList.toggle("is-open", !open);
+      });
+
+      nav.querySelectorAll("a").forEach(link => link.addEventListener("click", closeMenu));
+      document.addEventListener("keydown", event => {
+        if (event.key === "Escape") closeMenu();
+      });
+      document.addEventListener("click", event => {
+        if (!nav.contains(event.target) && !menuButton.contains(event.target)) closeMenu();
+      });
+      window.addEventListener("resize", () => {
+        if (window.innerWidth > 1050) closeMenu();
+      });
+    }
+
+    renderCatalog();
+  </script>
+</body>
+</html>
