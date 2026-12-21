@@ -376,8 +376,7 @@ button { color: inherit; }
   background:radial-gradient(ellipse at 82% 50%,rgba(113,61,255,.2),transparent 44%),var(--panel);
 }
 .monitor-showcase[hidden] { display:none; }
-.monitor-showcase > img { width:100%; height:260px; display:block; border-radius:10px; object-fit:contain; object-position:center; background:#080914; }
-.computer-showcase > img, .gpu-showcase > img, .cpu-showcase > img, .ssd-showcase > img, .ram-showcase > img, .psu-showcase > img, .headset-showcase > img, .keyboard-showcase > img { height:300px; object-fit:contain; background:#080914; }
+.monitor-showcase > img { width:100%; height:auto; display:block; border-radius:10px; object-fit:cover; object-position:center; background:#080914; }
 .monitor-showcase-copy { padding:18px; }
 .monitor-showcase-copy .eyebrow { margin-bottom:10px; }
 .monitor-showcase-copy h3 { margin:0; font-size:clamp(22px,3vw,34px); line-height:1.08; }
@@ -1887,8 +1886,6 @@ html[data-theme="dark"] .pc-page:not(.home-page) .pc-header {
   .catalog-sidebar { position: static; }
   .filters { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
   .monitor-showcase { grid-template-columns:1fr; gap:8px; padding:10px; }
-  .monitor-showcase > img { height:210px; }
-  .computer-showcase > img, .gpu-showcase > img, .cpu-showcase > img, .ssd-showcase > img, .ram-showcase > img, .psu-showcase > img, .headset-showcase > img, .keyboard-showcase > img { height:220px; }
   .monitor-showcase-copy { padding:12px; }
   .product-card, html[data-theme="dark"] .product-card { grid-template-columns: 1fr; }
   .product-card .product-visual { height: 210px; }
